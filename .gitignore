@@ -138,3 +138,10 @@ dmypy.json
 
 # Pyre type checker
 .pyre/
+
+# TX: demo outputs, local videos and 2D weights
+demo/output/
+demo/video/
+pose2d/lib/checkpoint/
+*.pth
+*.weights
